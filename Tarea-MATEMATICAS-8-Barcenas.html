@@ -1,0 +1,1434 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Maria Jose Barcenas Hernandez">
+
+<title>Tarea 8</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="Untitled-1_files/libs/clipboard/clipboard.min.js"></script>
+<script src="Untitled-1_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="Untitled-1_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="Untitled-1_files/libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="Untitled-1_files/libs/quarto-html/popper.min.js"></script>
+<script src="Untitled-1_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="Untitled-1_files/libs/quarto-html/anchor.min.js"></script>
+<link href="Untitled-1_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="Untitled-1_files/libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="Untitled-1_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="Untitled-1_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="Untitled-1_files/libs/bootstrap/bootstrap-943e08653f4bd8ac7ab9292bfc489267.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Tarea 8</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Maria Jose Barcenas Hernandez </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="mi-primer-documento-en-quarto-visual-studio-code" class="level1">
+<h1>Mi primer documento en quarto visual studio code</h1>
+</section>
+<section id="problema-1" class="level1">
+<h1>Problema 1</h1>
+<p>Calcular: <span class="math display">\[
+\frac{5!}{2!\,3!}
+\]</span></p>
+<p>#Resolución <span class="math display">\[
+\frac{5!}{2!\,3!} = \frac{5 \times 4 \times 3!}{(2 \times 1) \times 3!} = \frac{5 \times 4}{2} = \frac{20}{2} = 10
+\]</span></p>
+<p>#Resultado $$ = 10</p>
+<section id="problema-2" class="level3">
+<h3 class="anchored" data-anchor-id="problema-2">Problema 2</h3>
+<section id="a" class="level4">
+<h4 class="anchored" data-anchor-id="a">a)</h4>
+<p><span class="math display">\[
+\frac{750!}{50!\,700!} = 4.9433979 \times 10^{76}
+\]</span></p>
+</section>
+<section id="b" class="level4">
+<h4 class="anchored" data-anchor-id="b">b)</h4>
+<p><span class="math display">\[
+\frac{380!}{345!\,30!} = 1.0833993 \times 10^{46}
+\]</span></p>
+</section>
+<section id="c" class="level4">
+<h4 class="anchored" data-anchor-id="c">c)</h4>
+<p>$$ = 221510519.9999972</p>
+</section>
+</section>
+<section id="problema-3" class="level3">
+<h3 class="anchored" data-anchor-id="problema-3">Problema 3</h3>
+<p>Calcular: <span class="math display">\[
+\frac{20!}{19!}
+\]</span></p>
+</section>
+<section id="resolución" class="level3">
+<h3 class="anchored" data-anchor-id="resolución">Resolución</h3>
+<p><span class="math display">\[
+\frac{20!}{19!} = \frac{20 \times 19!}{19!} = 20
+\]</span></p>
+</section>
+<section id="resultado" class="level3">
+<h3 class="anchored" data-anchor-id="resultado">Resultado</h3>
+<p><span class="math display">\[
+\frac{20!}{19!} = 20
+\]</span></p>
+</section>
+<section id="problema-4" class="level3">
+<h3 class="anchored" data-anchor-id="problema-4">Problema 4</h3>
+<p><em>problema</em> Standard automobile license plates in a country display 2 numbers, followed by 3 letters, followed by 2 numbers. How many different standard plates are possible in this system? (Assume repetition of letters and numbers is allowed.)</p>
+<p>Una placa tiene la forma: <strong>2 números — 3 letras — 2 números</strong></p>
+<ul>
+<li>Dígitos (0–9): 10 opciones cada uno → 4 dígitos en total → <span class="math inline">\(10^4\)</span></li>
+<li>Letras (A–Z): 26 opciones cada una → 3 letras → <span class="math inline">\(26^3\)</span></li>
+</ul>
+<p><span class="math display">\[
+10^4 \times 26^3 = 10000 \times 17576 = 175\,760\,000
+\]</span></p>
+</section>
+<section id="resultado-1" class="level3">
+<h3 class="anchored" data-anchor-id="resultado-1">Resultado</h3>
+<p><span class="math display">\[
+175760000
+\]</span></p>
+</section>
+<section id="problema-5" class="level3">
+<h3 class="anchored" data-anchor-id="problema-5">Problema 5</h3>
+<p><em>problema</em> A true-false contains 7 questions. In how many different ways can the 7-questions test be answered? Cada pregunta tiene <strong>2 opciones</strong>: Verdadero o Falso. Hay <strong>7 preguntas</strong>:</p>
+<p><span class="math display">\[
+2 \times 2 \times 2 \times 2 \times 2 \times 2 \times 2 = 2^7 = 128
+\]</span></p>
+</section>
+<section id="resultado-2" class="level3">
+<h3 class="anchored" data-anchor-id="resultado-2">Resultado</h3>
+<p><span class="math display">\[
+128
+\]</span></p>
+</section>
+<section id="problem-6" class="level3">
+<h3 class="anchored" data-anchor-id="problem-6">Problem 6</h3>
+<p><strong>problema</strong> 713 tennis players enter an elimination tournament. In each round they pair up; if the number is odd, one player sits out that round. The winners and the player who sat out move on to the next round. Eventually only one champion remains. What is the total number of matches played? <strong>Razonamiento:</strong> Para obtener 1 campeón, deben ser eliminados los otros 712 jugadores. Cada partido elimina exactamente a 1 jugador. Por lo tanto, se necesitan <strong>712 partidos</strong>. <span class="math display">\[
+713 - 1 = 712
+\]</span> ### Resultado <span class="math display">\[
+712
+\]</span></p>
+<p>### Problema 7 <em>problema</em> At a restaurant there are 5 kinds of pasta and 2 ttypes of sauce. How many different ways can a customer order one kind of pasta and one type of sauce? <strong>Análisis:</strong> - 5 tipos de pasta - 2 tipos de salsa - Multiplicamos las opciones:</p>
+<p><span class="math display">\[
+5 \times 2 = 10
+\]</span></p>
+<p><strong>Respuesta correcta:</strong> <strong>A. 10</strong></p>
+</section>
+<section id="problema-8" class="level3">
+<h3 class="anchored" data-anchor-id="problema-8">Problema 8</h3>
+<p><strong>Análisis:</strong> - Cuadrados: <strong>4</strong> (azul, verde, rojo, amarillo) - Círculos: <strong>2</strong> (azul, rojo) - Multiplicamos las opciones:</p>
+<p><span class="math display">\[
+4 \times 2 = 8
+\]</span></p>
+<p><strong>Respuesta correcta:</strong> <strong>B. 8</strong></p>
+</section>
+<section id="problema-9" class="level3">
+<h3 class="anchored" data-anchor-id="problema-9">Problema 9</h3>
+<p><strong>Análisis:</strong> Cada pregunta tiene <strong>2 opciones</strong>: Verdadero o Falso. Hay <strong>8 preguntas</strong>:</p>
+<p><span class="math display">\[
+2^8 = 256
+\]</span></p>
+<p><strong>Respuesta:</strong> <span class="math display">\[
+256
+\]</span></p>
+</section>
+<section id="problema-10" class="level3">
+<h3 class="anchored" data-anchor-id="problema-10">Problema 10</h3>
+<p><strong>Análisis:</strong> - <strong>Primeros 3 puestos (libros de matemáticas):</strong> 7 libros distintos → Permutación: <span class="math inline">\(7 \times 6 \times 5 = 210\)</span> - <strong>Últimos 2 puestos (libros de computación):</strong> 4 libros distintos → Permutación: <span class="math inline">\(4 \times 3 = 12\)</span></p>
+<p>Multiplicamos ambas posibilidades:</p>
+<p><span class="math display">\[
+210 \times 12 = 2520
+\]</span></p>
+<p><strong>Respuesta:</strong> <span class="math display">\[
+2520
+\]</span></p>
+</section>
+<section id="problema-11" class="level3">
+<h3 class="anchored" data-anchor-id="problema-11">Problema 11</h3>
+<p><strong>Análisis:</strong> - 1 letra: <strong>26 opciones</strong> - 1 dígito: <strong>10 opciones</strong> (0–9)</p>
+<p><span class="math display">\[
+26 \times 10 = 260
+\]</span></p>
+<p>Solo hay <strong>260 identificaciones posibles</strong> para <strong>4500 empleados</strong>, por lo que <strong>no es suficiente</strong>.</p>
+<p><strong>Respuestas:</strong> - Número de identificaciones: <strong>260</strong> - ¿Es posible asignar una distinta a cada empleado? <strong>No</strong> -</p>
+</section>
+<section id="problema-12" class="level3">
+<h3 class="anchored" data-anchor-id="problema-12">Problema 12</h3>
+<p><strong>a) Todas las secuencias posibles:</strong> Cada lanzamiento tiene 6 opciones, se lanza 5 veces:</p>
+<p><span class="math display">\[
+6^5 = 7776
+\]</span></p>
+<p><strong>b) Secuencias con solo números pares:</strong> Números pares en un dado: 2, 4, 6 → <strong>3 opciones</strong> por lanzamiento:</p>
+<p><span class="math display">\[
+3^5 = 243
+\]</span></p>
+<p><strong>c) Primera, tercera y cuarta posición iguales:</strong> - Posiciones 1, 3, 4: mismo número → 6 opciones - Posición 2: 6 opciones - Posición 5: 6 opciones</p>
+<p><span class="math display">\[
+6 \times 6 \times 6 = 6^3 = 216
+\]</span></p>
+<p><strong>Respuestas:</strong> - a) <strong>7776</strong> - b) <strong>243</strong> - c) <strong>216</strong> -</p>
+</section>
+<section id="problema-13" class="level3">
+<h3 class="anchored" data-anchor-id="problema-13">Problema 13</h3>
+<p><strong>Análisis:</strong> - Elegimos <strong>capitán primero</strong>: 29 opciones - Luego el <strong>primer suplente</strong>: 28 opciones restantes - Luego el <strong>segundo suplente</strong>: 27 opciones restantes</p>
+<p><span class="math display">\[
+29 \times 28 \times 27 = 21924
+\]</span></p>
+<p><strong>Respuesta:</strong> <span class="math display">\[
+10962
+\]</span></p>
+</section>
+<section id="problema-14" class="level3">
+<h3 class="anchored" data-anchor-id="problema-14">Problema 14</h3>
+<p><strong>Análisis:</strong> Números de 4 dígitos: 1000 a 9999</p>
+<p><strong>a) Dígitos distintos:</strong> - Primer dígito: 9 opciones (1–9) - Segundo dígito: 9 opciones restantes (0–9 sin repetir) - Tercer dígito: 8 opciones restantes - Cuarto dígito: 7 opciones restantes</p>
+<p><span class="math display">\[
+9 \times 9 \times 8 \times 7 = 4536
+\]</span></p>
+<p><strong>b) Divisibles por 5 y por 7:</strong> Deben ser divisibles por 35 (mínimo común múltiplo).</p>
+<p><span class="math display">\[
+\left\lfloor \frac{9999}{35} \right\rfloor - \left\lfloor \frac{999}{35} \right\rfloor = 285 - 28 = 257
+\]</span></p>
+<p><strong>c) Divisibles por 7:</strong></p>
+<p><span class="math display">\[
+\left\lfloor \frac{9999}{7} \right\rfloor - \left\lfloor \frac{999}{7} \right\rfloor = 1428 - 142 = 1286
+\]</span></p>
+<p><strong>d) Números pares:</strong> - Primer dígito: 9 opciones (1–9) - Último dígito: 5 opciones pares (0, 2, 4, 6, 8) - Segundo y tercer dígito: 10 opciones cada uno</p>
+<p><span class="math display">\[
+9 \times 10 \times 10 \times 5 = 4500
+\]</span></p>
+<p><strong>Respuestas:</strong> - a) <strong>4536</strong> - b) <strong>257</strong> - c) <strong>1286</strong> - d) <strong>4500</strong> -</p>
+</section>
+<section id="problema-15" class="level3">
+<h3 class="anchored" data-anchor-id="problema-15">Problema 15</h3>
+<p><strong>Análisis:</strong> Tenemos 7 letras en total: 5 H idénticas y 2 T idénticas. Usamos la fórmula de <strong>permutaciones con repetición</strong>:</p>
+<p><span class="math display">\[
+\frac{7!}{5! \cdot 2!} = \frac{7 \times 6 \times 5!}{5! \times 2 \times 1} = \frac{42}{2} = 21
+\]</span></p>
+<p><strong>Respuesta:</strong> <span class="math display">\[
+21
+\]</span></p>
+</section>
+<section id="problema-16" class="level3">
+<h3 class="anchored" data-anchor-id="problema-16">Problema 16</h3>
+<p><strong>Datos:</strong> - Canicas rojas: 4 - Canicas amarillas: 2 - Canicas verdes: 5 - Total: 4 + 2 + 5 = <strong>11 canicas</strong></p>
+<p><strong>a) Canicas del mismo color indistinguibles:</strong> Permutaciones con repetición:</p>
+<p><span class="math display">\[
+\frac{11!}{4! \cdot 2! \cdot 5!} = \frac{39916800}{24 \cdot 2 \cdot 120} = 6930
+\]</span></p>
+<p><strong>b) Todas las canicas de distinto tamaño:</strong> Todas son distintas → permutación simple de 11 elementos:</p>
+<p><span class="math display">\[
+11! = 39916800
+\]</span></p>
+<p><strong>Respuestas:</strong> - a) <strong>6930</strong> - b) <strong>39916800</strong> -</p>
+</section>
+<section id="problema-17" class="level3">
+<h3 class="anchored" data-anchor-id="problema-17">Problema 17</h3>
+<p><strong>Análisis:</strong> Son 5 corredores y todos los puestos son distintos (1er, 2do, 3er, 4to y 5to lugar):</p>
+<p><span class="math display">\[
+5! = 5 \times 4 \times 3 \times 2 \times 1 = 120
+\]</span></p>
+<p><strong>Respuesta:</strong> <span class="math display">\[
+120
+\]</span></p>
+</section>
+<section id="problema-18" class="level3">
+<h3 class="anchored" data-anchor-id="problema-18">Problema 18</h3>
+<p><strong>Datos:</strong> 4 novelas + 2 de matemáticas + 1 de biología = <strong>7 libros distintos en total</strong></p>
+<p><strong>a) Cualquier orden:</strong> Todos los libros son distintos → permutación de 7 elementos:</p>
+<p><span class="math display">\[
+7! = 5040
+\]</span></p>
+<p><strong>b) Matemáticas juntas y novelas juntas:</strong> - Bloque de novelas: <span class="math inline">\(4! = 24\)</span> formas de ordenarlas - Bloque de matemáticas: <span class="math inline">\(2! = 2\)</span> formas de ordenarlas - Bloque de biología: solo 1 libro - Los 3 bloques se pueden ordenar de <span class="math inline">\(3! = 6\)</span> formas</p>
+<p><span class="math display">\[
+4! \times 2! \times 3! = 24 \times 2 \times 6 = 288
+\]</span></p>
+<p><strong>c) Solo matemáticas juntas:</strong> - Tratamos los 2 libros de matemáticas como <strong>1 bloque</strong>: en total tenemos <span class="math inline">\(1 + 4 + 1 = 6\)</span> elementos - Los 6 elementos se ordenan: <span class="math inline">\(6! = 720\)</span> - Dentro del bloque de matemáticas: <span class="math inline">\(2! = 2\)</span> formas</p>
+<p><span class="math display">\[
+6! \times 2! = 720 \times 2 = 1440
+\]</span></p>
+<p><strong>Respuestas:</strong> - a) <strong>5040</strong> - b) <strong>288</strong> - c) <strong>1440</strong> -</p>
+</section>
+<section id="problema-19" class="level3">
+<h3 class="anchored" data-anchor-id="problema-19">Problema 19</h3>
+<p><strong>Análisis:</strong> - Hay 10 equipos. Primero contamos cuántos <strong>pares distintos</strong> de equipos se enfrentan entre sí:</p>
+<p><span class="math display">\[
+\binom{10}{2} = \frac{10 \times 9}{2} = 45
+\]</span></p>
+<ul>
+<li>Cada par juega <strong>12 partidos</strong> entre sí:</li>
+</ul>
+<p><span class="math display">\[
+45 \times 12 = 540
+\]</span></p>
+<p><strong>Respuesta:</strong> <span class="math display">\[
+540
+\]</span></p>
+</section>
+<section id="problema-20" class="level3">
+<h3 class="anchored" data-anchor-id="problema-20">Problema 20</h3>
+<p><strong>Análisis:</strong> - Conjunto: <span class="math inline">\(\{A,B,C,D,E,F,G\}\)</span> → <strong>7 elementos</strong> - El subconjunto debe tener <strong>4 elementos e incluir siempre a A</strong> - Si A ya está incluida, solo necesitamos elegir <strong>3 elementos más</strong> de los <strong>6 restantes</strong> (<span class="math inline">\(B\)</span> a <span class="math inline">\(G\)</span>):</p>
+<p><span class="math display">\[
+\binom{6}{3} = \frac{6 \times 5 \times 4}{3 \times 2 \times 1} = 20
+\]</span></p>
+<p><strong>Respuesta:</strong> <span class="math display">\[
+20
+\]</span></p>
+</section>
+<section id="problema-21" class="level3">
+<h3 class="anchored" data-anchor-id="problema-21">Problema 21</h3>
+<p><strong>Análisis:</strong> Elegimos 2 personas de 5 y <strong>el orden no importa</strong> → es una combinación:</p>
+<p><span class="math display">\[
+\binom{5}{2} = \frac{5 \times 4}{2 \times 1} = 10
+\]</span></p>
+<p><strong>Respuesta:</strong> <span class="math display">\[
+10
+\]</span></p>
+</section>
+<section id="problema-22" class="level3">
+<h3 class="anchored" data-anchor-id="problema-22">Problema 22</h3>
+<p><strong>Análisis:</strong> Elegimos 4 CDs de 10 y el orden no importa → combinación:</p>
+<p><span class="math display">\[
+\binom{10}{4} = \frac{10 \times 9 \times 8 \times 7}{4 \times 3 \times 2 \times 1} = 210
+\]</span></p>
+<p><strong>Respuesta:</strong> <span class="math display">\[
+210
+\]</span></p>
+</section>
+<section id="problema-23" class="level3">
+<h3 class="anchored" data-anchor-id="problema-23">Problema 23</h3>
+<p><strong>Análisis:</strong> Tenemos 4 A’s, 4 B’s y 4 C’s, divididos en tres bloques de 4 posiciones cada uno: - Bloque 1 (posiciones 1–4): <strong>no puede tener A’s</strong> → solo B’s y C’s - Bloque 2 (posiciones 5–8): <strong>no puede tener B’s</strong> → solo A’s y C’s - Bloque 3 (posiciones 9–12): <strong>no puede tener C’s</strong> → solo A’s y B’s</p>
+<p>Llamamos <span class="math inline">\(k\)</span> = número de B’s en el primer bloque. Entonces: - Bloque 1: <span class="math inline">\(k\)</span> B’s, <span class="math inline">\((4-k)\)</span> C’s → <span class="math inline">\(\binom{4}{k}\)</span> formas - Bloque 3 necesita las <span class="math inline">\(4-k\)</span> C’s que sobran del bloque 1 → tiene <span class="math inline">\((4-(4-k)) = k\)</span> A’s y <span class="math inline">\((4-k)\)</span> B’s → <span class="math inline">\(\binom{4}{k}\)</span> formas - Bloque 2 recibe las <span class="math inline">\(4-k\)</span> A’s que sobran del bloque 3 → tiene <span class="math inline">\((4-k)\)</span> A’s y <span class="math inline">\(k\)</span> C’s → <span class="math inline">\(\binom{4}{k}\)</span> formas</p>
+<p><span class="math inline">\(k\)</span> puede ser 0, 1, 2, 3, 4. Sumamos todos los casos:</p>
+<p><span class="math display">\[
+\sum_{k=0}^4 \binom{4}{k}^3
+= 1^3 + 4^3 + 6^3 + 4^3 + 1^3
+= 1 + 64 + 216 + 64 + 1
+= 346
+\]</span></p>
+<p><strong>Respuesta:</strong> <span class="math display">\[
+346
+\]</span></p>
+</section>
+<section id="problema-24" class="level3">
+<h3 class="anchored" data-anchor-id="problema-24">Problema 24</h3>
+<p><strong>Datos:</strong> 8 agentes de Control, 21 agentes de KAOS → Total = 29 agentes</p>
+<hr>
+<p><strong>Parte 1: 2 de Control y 3 de KAOS</strong></p>
+<p><span class="math display">\[
+\binom{8}{2} \times \binom{21}{3} = 28 \times 1330 = \boldsymbol{37240}
+\]</span></p>
+<hr>
+<p><strong>Parte 2: Al menos 1 de Control</strong> Calculamos <strong>todos los equipos de 5</strong> menos <strong>los que NO tienen nadie de Control</strong>:</p>
+<p><span class="math display">\[
+\binom{29}{5} - \binom{21}{5} = 118755 - 20349 = \boldsymbol{98406}
+\]</span></p>
+<hr>
+<p><strong>Respuestas:</strong> - 2 Control + 3 KAOS: <strong>37240</strong> - Al menos 1 de Control: <strong>98406</strong> -</p>
+</section>
+<section id="problema-25" class="level3">
+<h3 class="anchored" data-anchor-id="problema-25">Problema 25</h3>
+<p><strong>Parte 1: Número de alineaciones posibles</strong> Son <strong>9 posiciones distintas</strong> y hay <strong>16 jugadores</strong>. El orden importa → permutación:</p>
+<p><span class="math display">\[
+P(16,9) = 16 \times 15 \times 14 \times 13 \times 12 \times 11 \times 10 \times 9 \times 8 = \boldsymbol{4151347200}
+\]</span></p>
+<p><strong>Parte 2: Temporadas completas sin repetir alineación</strong> - Cada juego usa <strong>9 alineaciones</strong> (una por entrada) - Cada temporada tiene <strong>107 juegos</strong> → <span class="math inline">\(107 \times 9 = 963\)</span> alineaciones por temporada</p>
+<p>Dividimos el total de alineaciones entre las que usa una temporada:</p>
+<p><span class="math display">\[
+\left\lfloor \frac{4151347200}{963} \right\rfloor = \boldsymbol{4310848}
+\]</span></p>
+<p><strong>Respuestas:</strong> - Alineaciones distintas: <strong>4151347200</strong> - Temporadas completas: <strong>4310848</strong> -</p>
+</section>
+<section id="problema-26" class="level3">
+<h3 class="anchored" data-anchor-id="problema-26">Problema 26</h3>
+<p><strong>Análisis:</strong> - Corazones: 13 cartas → elegimos 3: <span class="math inline">\(\binom{13}{3}\)</span> - Tréboles: 13 cartas → elegimos 2: <span class="math inline">\(\binom{13}{2}\)</span> - Las 2 cartas restantes deben ser de los otros 2 palos (diamantes + picas = 26 cartas): elegimos 2: <span class="math inline">\(\binom{26}{2}\)</span></p>
+<p><span class="math display">\[
+\binom{13}{3} \times \binom{13}{2} \times \binom{26}{2} = 286 \times 78 \times 325 = \boldsymbol{7250100}
+\]</span></p>
+<p><strong>Respuesta:</strong> <span class="math display">\[
+7250100
+\]</span></p>
+</section>
+<section id="problema-27" class="level3">
+<h3 class="anchored" data-anchor-id="problema-27">Problema 27</h3>
+<p><strong>Análisis:</strong> El orden de los amigos invitados no importa → es una <strong>combinación</strong>:</p>
+<p><span class="math display">\[
+\binom{13}{3} = \frac{13 \times 12 \times 11}{3 \times 2 \times 1} = 286
+\]</span></p>
+<p><strong>Respuesta:</strong> <span class="math display">\[
+286
+\]</span></p>
+</section>
+<section id="problema-28" class="level3">
+<h3 class="anchored" data-anchor-id="problema-28">Problema 28</h3>
+<p><strong>Datos:</strong> 32 impresoras → 5 defectuosas, 27 en buen estado. Se eligen 3.</p>
+<hr>
+<p><strong>(a) Total de selecciones posibles:</strong></p>
+<p><span class="math display">\[
+\binom{32}{3} = \frac{32 \times 31 \times 30}{3 \times 2 \times 1} = \boldsymbol{4960}
+\]</span></p>
+<hr>
+<p><strong>(b) Selecciones sin ninguna impresora defectuosa:</strong> Elegimos las 3 de las 27 que funcionan:</p>
+<p><span class="math display">\[
+\binom{27}{3} = \frac{27 \times 26 \times 25}{3 \times 2 \times 1} = \boldsymbol{2925}
+\]</span></p>
+<hr>
+<p><strong>Respuestas:</strong> - (a) <strong>4960</strong> - (b) <strong>2925</strong> -</p>
+</section>
+<section id="problema-29" class="level3">
+<h3 class="anchored" data-anchor-id="problema-29">Problema 29</h3>
+<p><strong>Análisis:</strong> - Hay <strong>4 reyes</strong> en la baraja → elegimos 3: <span class="math inline">\(\binom{4}{3} = 4\)</span> - Hay <strong>4 reinas</strong> en la baraja → elegimos 2: <span class="math inline">\(\binom{4}{2} = 6\)</span></p>
+<p><span class="math display">\[
+4 \times 6 = \boldsymbol{24}
+\]</span></p>
+<p><strong>Respuesta:</strong> <span class="math display">\[
+24
+\]</span></p>
+</section>
+<section id="problema-30" class="level3">
+<h3 class="anchored" data-anchor-id="problema-30">Problema 30</h3>
+<p><strong>Análisis:</strong> El orden de los ingredientes no importa → combinación:</p>
+<p><span class="math display">\[
+\binom{16}{2} = \frac{16 \times 15}{2 \times 1} = 120
+\]</span></p>
+<p><strong>Respuesta:</strong> <span class="math display">\[
+120
+\]</span></p>
+</section>
+<section id="problema-31" class="level3">
+<h3 class="anchored" data-anchor-id="problema-31">Problema 31</h3>
+<p><strong>Análisis preliminar:</strong> Un conjunto con 3 elementos tiene <span class="math inline">\(2^3 = 8\)</span> subconjuntos distintos.</p>
+<hr>
+<p><strong>(a) Principio del palomar — al menos 3 idénticos:</strong> En el peor caso, cada uno de los 8 subconjuntos aparece 2 veces. Con un subconjunto más, obligatoriamente uno aparecerá 3 veces:</p>
+<p><span class="math display">\[
+8 \times 2 + 1 = \boldsymbol{17}
+\]</span></p>
+<hr>
+<p><strong>(b) 33 subconjuntos en total:</strong> Dividimos 33 entre los 8 tipos distintos:</p>
+<p><span class="math display">\[
+33 \div 8 = 4 \text{ con residuo } 1
+\]</span></p>
+<p>Por lo tanto, al menos uno aparece <span class="math inline">\(4 + 1 = \boldsymbol{5}\)</span> veces.</p>
+<hr>
+<p><strong>Respuestas:</strong> - (a) <strong>17</strong> - (b) <strong>5</strong> -</p>
+</section>
+<section id="problema-32" class="level3">
+<h3 class="anchored" data-anchor-id="problema-32">Problema 32</h3>
+<hr>
+<p><strong>(a) Meses del año — 75 personas:</strong></p>
+<p><span class="math display">\[
+75 \div 12 = 6 \text{ con residuo } 3
+\]</span></p>
+<p><span class="math display">\[
+\lceil 75/12 \rceil = 6 + 1 = \boldsymbol{7}
+\]</span></p>
+<hr>
+<p><strong>(b) Días del año (sin 29 feb) — garantizar al menos 7 el mismo día:</strong> Hay <strong>365 días</strong> distintos. En el peor caso, cada día tiene 6 personas:</p>
+<p><span class="math display">\[
+365 \times 6 + 1 = 2190 + 1 = \boldsymbol{2191}
+\]</span></p>
+<hr>
+<p><strong>Respuestas:</strong> - (a) <strong>7</strong> - (b) <strong>2191</strong> -</p>
+</section>
+<section id="problema-33" class="level3">
+<h3 class="anchored" data-anchor-id="problema-33">Problema 33</h3>
+<p><strong>Datos:</strong> 9 rojas, 9 azules</p>
+<hr>
+<p><strong>(a) Al menos 3 azules — peor caso:</strong> Primero saca todas las rojas, luego 3 azules:</p>
+<p><span class="math display">\[
+9 + 3 = \boldsymbol{12}
+\]</span></p>
+<hr>
+<p><strong>(b) Al menos 3 del mismo color — principio del palomar:</strong> Peor caso: 2 de cada color. Con una más se cumple:</p>
+<p><span class="math display">\[
+2 + 2 + 1 = \boldsymbol{5}
+\]</span></p>
+<hr>
+<p><strong>Respuestas:</strong> - (a) <strong>12</strong> - (b) <strong>5</strong> -</p>
+</section>
+<section id="problema-34" class="level3">
+<h3 class="anchored" data-anchor-id="problema-34">Problema 34</h3>
+<p><strong>Fórmula:</strong> <span class="math display">\[
+|A \cup B| = |A| + |B| - |A \cap B|
+\]</span></p>
+<p><strong>Sustituimos:</strong> <span class="math display">\[
+30 + 20 - 6 = \boldsymbol{44}
+\]</span></p>
+<p><strong>Respuesta:</strong> <span class="math display">\[
+44
+\]</span></p>
+</section>
+<section id="problema-35" class="level3">
+<h3 class="anchored" data-anchor-id="problema-35">Problema 35</h3>
+<p><strong>Fórmula de inclusión-exclusión para 3 conjuntos:</strong> <span class="math display">\[
+|A \cup B \cup C| = |A| + |B| + |C| - |A \cap B| - |A \cap C| - |B \cap C| + |A \cap B \cap C|
+\]</span></p>
+<p><strong>Sustituimos los valores:</strong> <span class="math display">\[
+100 + 200 + 300 - 10 - 15 - 20 + 5
+\]</span> <span class="math display">\[
+= 600 - 45 + 5 = \boldsymbol{560}
+\]</span></p>
+<p><strong>Respuesta:</strong> <span class="math display">\[
+560
+\]</span></p>
+</section>
+<section id="problema-36" class="level3">
+<h3 class="anchored" data-anchor-id="problema-36">Problema 36</h3>
+<p><strong>Fórmula de inclusión-exclusión:</strong> <span class="math display">\[
+|A \cup B \cup C| = |A|+|B|+|C|-|A\cap B|-|A\cap C|-|B\cap C|+|A\cap B\cap C|
+\]</span></p>
+<p><strong>Sustituimos y despejamos <span class="math inline">\(x\)</span> = personas que gustan de los tres tipos:</strong> <span class="math display">\[
+330 = 120 + 210 + 220 - 60 - 75 - 100 + x
+\]</span> <span class="math display">\[
+330 = 550 - 235 + x
+\]</span> <span class="math display">\[
+330 = 315 + x
+\]</span> <span class="math display">\[
+x = 330 - 315 = \boldsymbol{15}
+\]</span></p>
+<p><strong>Respuesta:</strong> <span class="math display">\[
+15
+\]</span></p>
+</section>
+<section id="problema-37" class="level3">
+<h3 class="anchored" data-anchor-id="problema-37">Problema 37</h3>
+<p><strong>Fórmula de inclusión-exclusión para 4 conjuntos:</strong></p>
+<p><span class="math display">\[
+\begin{aligned}
+|A_1 \cup A_2 \cup A_3 \cup A_4|
+&amp;= \sum|A_i| - \sum|A_i \cap A_j| + \sum|A_i \cap A_j \cap A_k| - |A_1 \cap A_2 \cap A_3 \cap A_4|
+\end{aligned}
+\]</span></p>
+<p><strong>Datos:</strong> - Cada conjunto: <span class="math inline">\(95\)</span> → <span class="math inline">\(\sum|A_i| = 4 \times 95 = 380\)</span> - Cada par comparte: <span class="math inline">\(54\)</span> → hay <span class="math inline">\(\binom{4}{2}=6\)</span> pares → <span class="math inline">\(6 \times 54 = 324\)</span> - Cada terna comparte: <span class="math inline">\(21\)</span> → hay <span class="math inline">\(\binom{4}{3}=4\)</span> ternas → <span class="math inline">\(4 \times 21 = 84\)</span> - Los cuatro conjuntos comparten: <span class="math inline">\(6\)</span></p>
+<p><strong>Sustituimos:</strong> <span class="math display">\[
+380 - 324 + 84 - 6 = \boldsymbol{134}
+\]</span></p>
+<p><strong>Respuesta:</strong> <span class="math display">\[
+134
+\]</span></p>
+</section>
+<section id="problema-38" class="level3">
+<h3 class="anchored" data-anchor-id="problema-38">Problema 38</h3>
+<p><strong>Datos:</strong> - Total de líneas: 15 - Verbo: <span class="math inline">\(|V| = 11\)</span> - Adjetivo: <span class="math inline">\(|A| = 10\)</span> - Ambos: <span class="math inline">\(|V \cap A| = 6\)</span></p>
+<hr>
+<p><strong>(a) Verbo pero sin adjetivo:</strong> <span class="math display">\[
+|V| - |V \cap A| = 11 - 6 = \boldsymbol{5}
+\]</span></p>
+<p><strong>(b) Adjetivo pero sin verbo:</strong> <span class="math display">\[
+|A| - |V \cap A| = 10 - 6 = \boldsymbol{4}
+\]</span></p>
+<p><strong>(c) Ni adjetivo ni verbo:</strong> Primero calculamos líneas con al menos uno: <span class="math display">\[
+|V \cup A| = 11 + 10 - 6 = 15
+\]</span> Líneas sin ninguno: <span class="math display">\[
+15 - 15 = \boldsymbol{0}
+\]</span></p>
+<hr>
+<p><strong>Respuestas:</strong> - Verbo, sin adjetivo: <strong>5</strong> - Adjetivo, sin verbo: <strong>4</strong> - Ninguno: <strong>0</strong> - ###Problema 39</p>
+</section>
+<section id="análisis" class="level2">
+<h2 class="anchored" data-anchor-id="análisis">Análisis</h2>
+<p>Datos del diagrama de Venn con tres conjuntos A, B y C:</p>
+<ul>
+<li>Solo A: 15</li>
+<li>Solo B: 10</li>
+<li>Solo C: 9</li>
+<li>A ∩ C solamente: 13</li>
+<li>A ∩ B solamente: 14</li>
+<li>B ∩ C solamente: 18</li>
+<li>A ∩ B ∩ C: 17</li>
+<li>Fuera de todos los conjuntos: 9</li>
+</ul>
+<section id="conjunto-a" class="level3">
+<h3 class="anchored" data-anchor-id="conjunto-a">Conjunto A</h3>
+<p><span class="math display">\[
+15 + 13 + 14 + 17 = 59
+\]</span></p>
+</section>
+<section id="conjunto-b" class="level3">
+<h3 class="anchored" data-anchor-id="conjunto-b">Conjunto B</h3>
+<p><span class="math display">\[
+10 + 14 + 17 + 18 = 59
+\]</span></p>
+</section>
+<section id="conjunto-c" class="level3">
+<h3 class="anchored" data-anchor-id="conjunto-c">Conjunto C</h3>
+<p><span class="math display">\[
+9 + 13 + 17 + 18 = 57
+\]</span></p>
+</section>
+<section id="universo-u" class="level3">
+<h3 class="anchored" data-anchor-id="universo-u">Universo U</h3>
+<p><span class="math display">\[
+15 + 10 + 9 + 13 + 14 + 18 + 17 + 9 = 105
+\]</span></p>
+</section>
+<section id="overlinec-cup-a-cup-b" class="level3">
+<h3 class="anchored" data-anchor-id="overlinec-cup-a-cup-b"><span class="math inline">\(\overline{C} \cup A \cup B\)</span></h3>
+<p>Todo excepto lo que está solo en C: <span class="math display">\[
+105 - 9 = 96
+\]</span></p>
+</section>
+<section id="a-cap-b-cap-overlinec" class="level3">
+<h3 class="anchored" data-anchor-id="a-cap-b-cap-overlinec"><span class="math inline">\(A \cap B \cap \overline{C}\)</span></h3>
+<p>Solo la región donde se cruzan A y B pero no C: <span class="math display">\[
+14
+\]</span></p>
+</section>
+</section>
+<section id="respuesta" class="level2">
+<h2 class="anchored" data-anchor-id="respuesta">Respuesta</h2>
+<p><span class="math display">\[
+A = 59
+\]</span> <span class="math display">\[
+B = 59
+\]</span> <span class="math display">\[
+C = 57
+\]</span> <span class="math display">\[
+U = 105
+\]</span> <span class="math display">\[
+\overline{C} \cup A \cup B = 96
+\]</span> <span class="math display">\[
+A \cap B \cap \overline{C} = 14
+\]</span></p>
+<p>###Problema 40</p>
+</section>
+<section id="análisis-1" class="level2">
+<h2 class="anchored" data-anchor-id="análisis-1">Análisis</h2>
+<p>Tenemos 310 estudiantes de Cálculo, 219 de Matemáticas Discretas, y 139 que cursaron ambas materias. Usamos la fórmula de la unión de dos conjuntos:</p>
+<p><span class="math display">\[
+|C \cup D| = |C| + |D| - |C \cap D|
+\]</span></p>
+<p><span class="math display">\[
+|C \cup D| = 310 + 219 - 139 = 390
+\]</span></p>
+</section>
+<section id="respuesta-1" class="level2">
+<h2 class="anchored" data-anchor-id="respuesta-1">Respuesta</h2>
+<p><span class="math display">\[
+390
+\]</span></p>
+<p>###Problema 41</p>
+</section>
+<section id="análisis-2" class="level2">
+<h2 class="anchored" data-anchor-id="análisis-2">Análisis</h2>
+<p>Tenemos 218 con bicicleta, 80 con auto, y 20 con ambos. Usamos la fórmula de la unión:</p>
+<p><span class="math display">\[
+|A \cup B| = |A| + |B| - |A \cap B|
+\]</span></p>
+<p><span class="math display">\[
+|A \cup B| = 218 + 80 - 20 = 278
+\]</span></p>
+</section>
+<section id="respuesta-2" class="level2">
+<h2 class="anchored" data-anchor-id="respuesta-2">Respuesta</h2>
+<p><span class="math display">\[
+278
+\]</span></p>
+<p>###Problema 42</p>
+</section>
+<section id="análisis-3" class="level2">
+<h2 class="anchored" data-anchor-id="análisis-3">Análisis</h2>
+<p>Tenemos 177 con iPhone, 93 con iPad, y 18 con ambos:</p>
+<p><span class="math display">\[
+|A \cup B| = 177 + 93 - 18 = 252
+\]</span></p>
+</section>
+<section id="respuesta-3" class="level2">
+<h2 class="anchored" data-anchor-id="respuesta-3">Respuesta</h2>
+<p><span class="math display">\[
+252
+\]</span></p>
+<p>###Problema 43</p>
+</section>
+<section id="análisis-4" class="level2">
+<h2 class="anchored" data-anchor-id="análisis-4">Análisis</h2>
+<p>Total de biólogos: 1186. Estudian insulina: 283, guerra biológica: 65, ambos: 17. Primero calculamos la unión:</p>
+<p><span class="math display">\[
+|A \cup B| = 283 + 65 - 17 = 331
+\]</span></p>
+<p>Restamos del total para obtener los que no estudian ninguno:</p>
+<p><span class="math display">\[
+1186 - 331 = 855
+\]</span></p>
+</section>
+<section id="respuesta-4" class="level2">
+<h2 class="anchored" data-anchor-id="respuesta-4">Respuesta</h2>
+<p><span class="math display">\[
+855
+\]</span></p>
+<p>###Problema 44</p>
+</section>
+<section id="análisis-5" class="level2">
+<h2 class="anchored" data-anchor-id="análisis-5">Análisis</h2>
+<p>Total estudiantes: 583. Matemáticas: 45, Filosofía: 19, ambos: 6.</p>
+<section id="ni-uno-ni-el-otro" class="level3">
+<h3 class="anchored" data-anchor-id="ni-uno-ni-el-otro">Ni uno ni el otro</h3>
+<p><span class="math display">\[
+|M \cup F| = 45 + 19 - 6 = 58
+\]</span></p>
+<p><span class="math display">\[
+583 - 58 = 525
+\]</span></p>
+</section>
+<section id="solo-matemáticas" class="level3">
+<h3 class="anchored" data-anchor-id="solo-matemáticas">Solo Matemáticas</h3>
+<p><span class="math display">\[
+45 - 6 = 39
+\]</span></p>
+</section>
+</section>
+<section id="respuesta-5" class="level2">
+<h2 class="anchored" data-anchor-id="respuesta-5">Respuesta</h2>
+<p><span class="math display">\[
+525
+\]</span> <span class="math display">\[
+39
+\]</span></p>
+<p>###Problema 45</p>
+</section>
+<section id="análisis-6" class="level2">
+<h2 class="anchored" data-anchor-id="análisis-6">Análisis</h2>
+<p>DS: 114, Wii: 217, ambos: 16. Calculamos “o pero no ambos”:</p>
+<p><span class="math display">\[
+(114 - 16) + (217 - 16) = 98 + 201 = 299
+\]</span></p>
+</section>
+<section id="respuesta-6" class="level2">
+<h2 class="anchored" data-anchor-id="respuesta-6">Respuesta</h2>
+<p><span class="math display">\[
+299
+\]</span></p>
+<p>###Problema 46</p>
+</section>
+<section id="análisis-7" class="level2">
+<h2 class="anchored" data-anchor-id="análisis-7">Análisis</h2>
+<p>Total empleados: 1000. Rock: 259, Pop: 339, Jazz: 135. Pop ∩ Rock: 142, Jazz ∩ Rock: 37, Pop ∩ Jazz: 40, todos tres: 10.</p>
+<section id="al-menos-un-género" class="level3">
+<h3 class="anchored" data-anchor-id="al-menos-un-género">Al menos un género</h3>
+<p><span class="math display">\[
+259 + 339 + 135 - 142 - 37 - 40 + 10 = 524
+\]</span></p>
+</section>
+<section id="no-les-gusta-ninguno" class="level3">
+<h3 class="anchored" data-anchor-id="no-les-gusta-ninguno">No les gusta ninguno</h3>
+<p><span class="math display">\[
+1000 - 524 = 476
+\]</span></p>
+</section>
+<section id="les-gusta-pop-pero-no-jazz" class="level3">
+<h3 class="anchored" data-anchor-id="les-gusta-pop-pero-no-jazz">Les gusta Pop pero no Jazz</h3>
+<p><span class="math display">\[
+339 - 40 = 299
+\]</span></p>
+</section>
+</section>
+<section id="respuesta-7" class="level2">
+<h2 class="anchored" data-anchor-id="respuesta-7">Respuesta</h2>
+<p><span class="math display">\[
+476
+\]</span> <span class="math display">\[
+299
+\]</span></p>
+<p>###Problema 47</p>
+</section>
+<section id="análisis-8" class="level2">
+<h2 class="anchored" data-anchor-id="análisis-8">Análisis</h2>
+<p>Total inversores: 1000. Correo: 604, Electrónico: 456, Ambos: 315.</p>
+<section id="no-reciben-boletín" class="level3">
+<h3 class="anchored" data-anchor-id="no-reciben-boletín">No reciben boletín</h3>
+<p><span class="math display">\[
+604 + 456 - 315 = 745
+\]</span></p>
+<p><span class="math display">\[
+1000 - 745 = 255
+\]</span></p>
+</section>
+<section id="solo-versión-electrónica" class="level3">
+<h3 class="anchored" data-anchor-id="solo-versión-electrónica">Solo versión electrónica</h3>
+<p><span class="math display">\[
+456 - 315 = 141
+\]</span></p>
+</section>
+</section>
+<section id="respuesta-8" class="level2">
+<h2 class="anchored" data-anchor-id="respuesta-8">Respuesta</h2>
+<p><span class="math display">\[
+255
+\]</span> <span class="math display">\[
+141
+\]</span></p>
+<p>###Problema 48</p>
+</section>
+<section id="análisis-9" class="level2">
+<h2 class="anchored" data-anchor-id="análisis-9">Análisis</h2>
+<p>Conjunto: {10, 11, 12, 13} → 4 elementos.</p>
+<section id="i-inyectiva-y-φ10-11" class="level3">
+<h3 class="anchored" data-anchor-id="i-inyectiva-y-φ10-11">(i) Inyectiva y φ(10) = 11</h3>
+<p>Quedan 3 elementos por permutar:</p>
+<p><span class="math display">\[
+3! = 3 \times 2 \times 1 = 6
+\]</span></p>
+</section>
+<section id="ii-inyectiva-y-φ10-11" class="level3">
+<h3 class="anchored" data-anchor-id="ii-inyectiva-y-φ10-11">(ii) Inyectiva y φ(10) ≠ 11</h3>
+<p>Total permutaciones menos el caso anterior:</p>
+<p><span class="math display">\[
+4! - 6 = 24 - 6 = 18
+\]</span></p>
+</section>
+</section>
+<section id="respuesta-9" class="level2">
+<h2 class="anchored" data-anchor-id="respuesta-9">Respuesta</h2>
+<p><span class="math display">\[
+6
+\]</span> <span class="math display">\[
+18
+\]</span></p>
+<p>###Problema 49</p>
+</section>
+<section id="análisis-10" class="level2">
+<h2 class="anchored" data-anchor-id="análisis-10">Análisis</h2>
+<p>Estructura: 3 letras + 4 dígitos + 3 letras = 6 letras y 4 dígitos.</p>
+<section id="con-repetición" class="level3">
+<h3 class="anchored" data-anchor-id="con-repetición">Con repetición</h3>
+<p><span class="math display">\[
+26^6 \times 10^4 = 308915776 \times 10000 = 3089157760000
+\]</span></p>
+</section>
+<section id="sin-repetición" class="level3">
+<h3 class="anchored" data-anchor-id="sin-repetición">Sin repetición</h3>
+<p><span class="math display">\[
+(26 \times 25 \times 24) \times (10 \times 9 \times 8 \times 7) \times (23 \times 22 \times 21) = 834995731200
+\]</span></p>
+</section>
+<section id="sin-repetición-2ª-letra-u-y-1er-dígito-8" class="level3">
+<h3 class="anchored" data-anchor-id="sin-repetición-2ª-letra-u-y-1er-dígito-8">Sin repetición, 2ª letra = ‘U’ y 1er dígito = ‘8’</h3>
+<p><span class="math display">\[
+(25 \times 1 \times 24) \times (1 \times 9 \times 8 \times 7) \times (22 \times 21 \times 20) = 2796441600
+\]</span></p>
+</section>
+<section id="probabilidad" class="level3">
+<h3 class="anchored" data-anchor-id="probabilidad">Probabilidad</h3>
+<p><span class="math display">\[
+\frac{1}{3089157760000}
+\]</span></p>
+</section>
+</section>
+<section id="respuesta-10" class="level2">
+<h2 class="anchored" data-anchor-id="respuesta-10">Respuesta</h2>
+<p><span class="math display">\[
+3089157760000
+\]</span> <span class="math display">\[
+834995731200
+\]</span> <span class="math display">\[
+2796441600
+\]</span> <span class="math display">\[
+\frac{1}{3089157760000}
+\]</span></p>
+<p>###Problema 50</p>
+</section>
+<section id="análisis-11" class="level2">
+<h2 class="anchored" data-anchor-id="análisis-11">Análisis</h2>
+<p>4 bases: A, C, T, G. Secuencia de longitud 24.</p>
+<section id="a-secuencias-posibles" class="level3">
+<h3 class="anchored" data-anchor-id="a-secuencias-posibles">(a) Secuencias posibles</h3>
+<p><span class="math display">\[
+4^{24} = 281474976710656
+\]</span></p>
+</section>
+<section id="b-mutaciones-de-una-letra" class="level3">
+<h3 class="anchored" data-anchor-id="b-mutaciones-de-una-letra">(b) Mutaciones de una letra</h3>
+<p>24 posiciones × 3 opciones distintas:</p>
+<p><span class="math display">\[
+24 \times 3 = 72
+\]</span></p>
+</section>
+<section id="c-mutaciones-de-dos-letras" class="level3">
+<h3 class="anchored" data-anchor-id="c-mutaciones-de-dos-letras">(c) Mutaciones de dos letras</h3>
+<p>Elegimos 2 posiciones y cada una tiene 3 opciones:</p>
+<p><span class="math display">\[
+\binom{24}{2} \times 3^2 = 276 \times 9 = 2484
+\]</span></p>
+</section>
+</section>
+<section id="respuesta-11" class="level2">
+<h2 class="anchored" data-anchor-id="respuesta-11">Respuesta</h2>
+<p><span class="math display">\[
+281474976710656
+\]</span> <span class="math display">\[
+72
+\]</span> <span class="math display">\[
+2484
+\]</span></p>
+</section>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
