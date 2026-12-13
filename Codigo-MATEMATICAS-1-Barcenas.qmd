@@ -1,0 +1,1138 @@
+---
+title: "Tarea 8"
+author: "Maria Jose Barcenas Hernandez"
+
+format: html
+---
+
+# Mi primer documento en quarto visual studio code
+# Problema 1
+Calcular:
+$$
+\frac{5!}{2!\,3!}
+$$
+
+#Resolución
+$$
+\frac{5!}{2!\,3!} = \frac{5 \times 4 \times 3!}{(2 \times 1) \times 3!} = \frac{5 \times 4}{2} = \frac{20}{2} = 10
+$$
+
+#Resultado
+$$
+\frac{5!}{2!\,3!} = 10
+
+### Problema 2
+
+#### a)
+$$
+\frac{750!}{50!\,700!} = 4.9433979 \times 10^{76}
+$$
+
+#### b)
+$$
+\frac{380!}{345!\,30!} = 1.0833993 \times 10^{46}
+$$
+
+#### c)
+$$
+\frac{606! - 601!}{603!} = 221510519.9999972
+
+### Problema 3
+
+Calcular:
+$$
+\frac{20!}{19!}
+$$
+
+### Resolución
+$$
+\frac{20!}{19!} = \frac{20 \times 19!}{19!} = 20
+$$
+
+### Resultado
+$$
+\frac{20!}{19!} = 20
+$$
+
+### Problema 4
+*problema*
+Standard automobile license plates in a country display 2 numbers, followed by 3 letters, followed by 2 numbers. How many different standard plates are possible in this system? (Assume repetition of letters and numbers is allowed.)
+
+Una placa tiene la forma: **2 números — 3 letras — 2 números**
+
+- Dígitos (0–9): 10 opciones cada uno → 4 dígitos en total → $10^4$
+- Letras (A–Z): 26 opciones cada una → 3 letras → $26^3$
+
+$$
+10^4 \times 26^3 = 10000 \times 17576 = 175\,760\,000
+$$
+
+### Resultado
+$$
+175760000
+$$
+
+### Problema 5
+*problema*
+A true-false contains 7 questions. In how many different ways can the 7-questions test be answered?
+Cada pregunta tiene **2 opciones**: Verdadero o Falso. Hay **7 preguntas**:
+
+$$
+2 \times 2 \times 2 \times 2 \times 2 \times 2 \times 2 = 2^7 = 128
+$$
+
+### Resultado
+$$
+128
+$$
+
+### Problem 6
+
+**problema**
+713 tennis players enter an elimination tournament. In each round they pair up; if the number is odd, one player sits out that round. The winners and the player who sat out move on to the next round. Eventually only one champion remains. What is the total number of matches played?
+**Razonamiento:**
+ Para obtener 1 campeón, deben ser eliminados los otros 712 jugadores. Cada partido elimina exactamente a 1 jugador. Por lo tanto, se necesitan **712 partidos**.
+ $$
+ 713 - 1 = 712
+ $$
+ ### Resultado
+ $$
+ 712
+ $$
+
+ ### Problema 7
+ *problema*
+ At a restaurant there are 5 kinds of pasta and 2 ttypes of sauce.
+How many different ways can a customer order one kind of pasta and one type of sauce?
+**Análisis:**
+- 5 tipos de pasta
+- 2 tipos de salsa
+- Multiplicamos las opciones:
+
+$$
+5 \times 2 = 10
+$$
+
+**Respuesta correcta:** **A. 10**
+
+### Problema 8
+
+**Análisis:**
+- Cuadrados: **4** (azul, verde, rojo, amarillo)
+- Círculos: **2** (azul, rojo)
+- Multiplicamos las opciones:
+
+$$
+4 \times 2 = 8
+$$
+
+**Respuesta correcta:** **B. 8**
+
+### Problema 9
+
+**Análisis:**
+Cada pregunta tiene **2 opciones**: Verdadero o Falso. Hay **8 preguntas**:
+
+$$
+2^8 = 256
+$$
+
+**Respuesta:**
+$$
+256
+$$
+
+### Problema 10
+
+**Análisis:**
+- **Primeros 3 puestos (libros de matemáticas):** 7 libros distintos → Permutación: $7 \times 6 \times 5 = 210$
+- **Últimos 2 puestos (libros de computación):** 4 libros distintos → Permutación: $4 \times 3 = 12$
+
+Multiplicamos ambas posibilidades:
+
+$$
+210 \times 12 = 2520
+$$
+
+**Respuesta:**
+$$
+2520
+$$
+
+### Problema 11
+
+**Análisis:**
+- 1 letra: **26 opciones**
+- 1 dígito: **10 opciones** (0–9)
+
+$$
+26 \times 10 = 260
+$$
+
+Solo hay **260 identificaciones posibles** para **4500 empleados**, por lo que **no es suficiente**.
+
+**Respuestas:**
+- Número de identificaciones: **260**
+- ¿Es posible asignar una distinta a cada empleado? **No**
+-
+
+### Problema 12
+
+**a) Todas las secuencias posibles:**
+Cada lanzamiento tiene 6 opciones, se lanza 5 veces:
+
+$$
+6^5 = 7776
+$$
+
+**b) Secuencias con solo números pares:**
+Números pares en un dado: 2, 4, 6 → **3 opciones** por lanzamiento:
+
+$$
+3^5 = 243
+$$
+
+**c) Primera, tercera y cuarta posición iguales:**
+- Posiciones 1, 3, 4: mismo número → 6 opciones
+- Posición 2: 6 opciones
+- Posición 5: 6 opciones
+
+$$
+6 \times 6 \times 6 = 6^3 = 216
+$$
+
+**Respuestas:**
+- a) **7776**
+- b) **243**
+- c) **216**
+-
+
+### Problema 13
+
+**Análisis:**
+- Elegimos **capitán primero**: 29 opciones
+- Luego el **primer suplente**: 28 opciones restantes
+- Luego el **segundo suplente**: 27 opciones restantes
+
+$$
+29 \times 28 \times 27 = 21924
+$$
+
+**Respuesta:**
+$$
+10962
+$$
+
+### Problema 14
+
+**Análisis:** Números de 4 dígitos: 1000 a 9999
+
+**a) Dígitos distintos:**
+- Primer dígito: 9 opciones (1–9)
+- Segundo dígito: 9 opciones restantes (0–9 sin repetir)
+- Tercer dígito: 8 opciones restantes
+- Cuarto dígito: 7 opciones restantes
+
+$$
+9 \times 9 \times 8 \times 7 = 4536
+$$
+
+**b) Divisibles por 5 y por 7:**
+Deben ser divisibles por 35 (mínimo común múltiplo).
+
+$$
+\left\lfloor \frac{9999}{35} \right\rfloor - \left\lfloor \frac{999}{35} \right\rfloor = 285 - 28 = 257
+$$
+
+**c) Divisibles por 7:**
+
+$$
+\left\lfloor \frac{9999}{7} \right\rfloor - \left\lfloor \frac{999}{7} \right\rfloor = 1428 - 142 = 1286
+$$
+
+**d) Números pares:**
+- Primer dígito: 9 opciones (1–9)
+- Último dígito: 5 opciones pares (0, 2, 4, 6, 8)
+- Segundo y tercer dígito: 10 opciones cada uno
+
+$$
+9 \times 10 \times 10 \times 5 = 4500
+$$
+
+**Respuestas:**
+- a) **4536**
+- b) **257**
+- c) **1286**
+- d) **4500**
+-
+
+### Problema 15
+
+**Análisis:**
+Tenemos 7 letras en total: 5 H idénticas y 2 T idénticas. Usamos la fórmula de **permutaciones con repetición**:
+
+$$
+\frac{7!}{5! \cdot 2!} = \frac{7 \times 6 \times 5!}{5! \times 2 \times 1} = \frac{42}{2} = 21
+$$
+
+**Respuesta:**
+$$
+21
+$$
+
+### Problema 16
+
+**Datos:**
+- Canicas rojas: 4
+- Canicas amarillas: 2
+- Canicas verdes: 5
+- Total: 4 + 2 + 5 = **11 canicas**
+
+**a) Canicas del mismo color indistinguibles:**
+Permutaciones con repetición:
+
+$$
+\frac{11!}{4! \cdot 2! \cdot 5!} = \frac{39916800}{24 \cdot 2 \cdot 120} = 6930
+$$
+
+**b) Todas las canicas de distinto tamaño:**
+Todas son distintas → permutación simple de 11 elementos:
+
+$$
+11! = 39916800
+$$
+
+**Respuestas:**
+- a) **6930**
+- b) **39916800**
+-
+
+### Problema 17
+
+**Análisis:**
+Son 5 corredores y todos los puestos son distintos (1er, 2do, 3er, 4to y 5to lugar):
+
+$$
+5! = 5 \times 4 \times 3 \times 2 \times 1 = 120
+$$
+
+**Respuesta:**
+$$
+120
+$$
+
+### Problema 18
+
+**Datos:** 4 novelas + 2 de matemáticas + 1 de biología = **7 libros distintos en total**
+
+**a) Cualquier orden:**
+Todos los libros son distintos → permutación de 7 elementos:
+
+$$
+7! = 5040
+$$
+
+**b) Matemáticas juntas y novelas juntas:**
+- Bloque de novelas: $4! = 24$ formas de ordenarlas
+- Bloque de matemáticas: $2! = 2$ formas de ordenarlas
+- Bloque de biología: solo 1 libro
+- Los 3 bloques se pueden ordenar de $3! = 6$ formas
+
+$$
+4! \times 2! \times 3! = 24 \times 2 \times 6 = 288
+$$
+
+**c) Solo matemáticas juntas:**
+- Tratamos los 2 libros de matemáticas como **1 bloque**: en total tenemos $1 + 4 + 1 = 6$ elementos
+- Los 6 elementos se ordenan: $6! = 720$
+- Dentro del bloque de matemáticas: $2! = 2$ formas
+
+$$
+6! \times 2! = 720 \times 2 = 1440
+$$
+
+**Respuestas:**
+- a) **5040**
+- b) **288**
+- c) **1440**
+-
+
+### Problema 19
+
+**Análisis:**
+- Hay 10 equipos. Primero contamos cuántos **pares distintos** de equipos se enfrentan entre sí:
+
+$$
+\binom{10}{2} = \frac{10 \times 9}{2} = 45
+$$
+
+- Cada par juega **12 partidos** entre sí:
+
+$$
+45 \times 12 = 540
+$$
+
+**Respuesta:**
+$$
+540
+$$
+
+### Problema 20
+
+**Análisis:**
+- Conjunto: $\{A,B,C,D,E,F,G\}$ → **7 elementos**
+- El subconjunto debe tener **4 elementos e incluir siempre a A**
+- Si A ya está incluida, solo necesitamos elegir **3 elementos más** de los **6 restantes** ($B$ a $G$):
+
+$$
+\binom{6}{3} = \frac{6 \times 5 \times 4}{3 \times 2 \times 1} = 20
+$$
+
+**Respuesta:**
+$$
+20
+$$
+
+### Problema 21
+
+**Análisis:**
+Elegimos 2 personas de 5 y **el orden no importa** → es una combinación:
+
+$$
+\binom{5}{2} = \frac{5 \times 4}{2 \times 1} = 10
+$$
+
+**Respuesta:**
+$$
+10
+$$
+
+### Problema 22
+
+**Análisis:**
+Elegimos 4 CDs de 10 y el orden no importa → combinación:
+
+$$
+\binom{10}{4} = \frac{10 \times 9 \times 8 \times 7}{4 \times 3 \times 2 \times 1} = 210
+$$
+
+**Respuesta:**
+$$
+210
+$$
+
+### Problema 23
+
+**Análisis:**
+Tenemos 4 A's, 4 B's y 4 C's, divididos en tres bloques de 4 posiciones cada uno:
+- Bloque 1 (posiciones 1–4): **no puede tener A's** → solo B's y C's
+- Bloque 2 (posiciones 5–8): **no puede tener B's** → solo A's y C's
+- Bloque 3 (posiciones 9–12): **no puede tener C's** → solo A's y B's
+
+Llamamos $k$ = número de B's en el primer bloque. Entonces:
+- Bloque 1: $k$ B's, $(4-k)$ C's → $\binom{4}{k}$ formas
+- Bloque 3 necesita las $4-k$ C's que sobran del bloque 1 → tiene $(4-(4-k)) = k$ A's y $(4-k)$ B's → $\binom{4}{k}$ formas
+- Bloque 2 recibe las $4-k$ A's que sobran del bloque 3 → tiene $(4-k)$ A's y $k$ C's → $\binom{4}{k}$ formas
+
+$k$ puede ser 0, 1, 2, 3, 4. Sumamos todos los casos:
+
+$$
+\sum_{k=0}^4 \binom{4}{k}^3
+= 1^3 + 4^3 + 6^3 + 4^3 + 1^3
+= 1 + 64 + 216 + 64 + 1
+= 346
+$$
+
+**Respuesta:**
+$$
+346
+$$
+
+### Problema 24
+
+**Datos:** 8 agentes de Control, 21 agentes de KAOS → Total = 29 agentes
+
+---
+
+**Parte 1: 2 de Control y 3 de KAOS**
+
+$$
+\binom{8}{2} \times \binom{21}{3} = 28 \times 1330 = \boldsymbol{37240}
+$$
+
+---
+
+**Parte 2: Al menos 1 de Control**
+Calculamos **todos los equipos de 5** menos **los que NO tienen nadie de Control**:
+
+$$
+\binom{29}{5} - \binom{21}{5} = 118755 - 20349 = \boldsymbol{98406}
+$$
+
+---
+
+**Respuestas:**
+- 2 Control + 3 KAOS: **37240**
+- Al menos 1 de Control: **98406**
+-
+
+### Problema 25
+
+**Parte 1: Número de alineaciones posibles**
+Son **9 posiciones distintas** y hay **16 jugadores**. El orden importa → permutación:
+
+$$
+P(16,9) = 16 \times 15 \times 14 \times 13 \times 12 \times 11 \times 10 \times 9 \times 8 = \boldsymbol{4151347200}
+$$
+
+**Parte 2: Temporadas completas sin repetir alineación**
+- Cada juego usa **9 alineaciones** (una por entrada)
+- Cada temporada tiene **107 juegos** → $107 \times 9 = 963$ alineaciones por temporada
+
+Dividimos el total de alineaciones entre las que usa una temporada:
+
+$$
+\left\lfloor \frac{4151347200}{963} \right\rfloor = \boldsymbol{4310848}
+$$
+
+**Respuestas:**
+- Alineaciones distintas: **4151347200**
+- Temporadas completas: **4310848**
+-
+
+### Problema 26
+
+**Análisis:**
+- Corazones: 13 cartas → elegimos 3: $\binom{13}{3}$
+- Tréboles: 13 cartas → elegimos 2: $\binom{13}{2}$
+- Las 2 cartas restantes deben ser de los otros 2 palos (diamantes + picas = 26 cartas): elegimos 2: $\binom{26}{2}$
+
+$$
+\binom{13}{3} \times \binom{13}{2} \times \binom{26}{2} = 286 \times 78 \times 325 = \boldsymbol{7250100}
+$$
+
+**Respuesta:**
+$$
+7250100
+$$
+
+### Problema 27
+
+**Análisis:**
+El orden de los amigos invitados no importa → es una **combinación**:
+
+$$
+\binom{13}{3} = \frac{13 \times 12 \times 11}{3 \times 2 \times 1} = 286
+$$
+
+**Respuesta:**
+$$
+286
+$$
+
+### Problema 28
+
+**Datos:** 32 impresoras → 5 defectuosas, 27 en buen estado. Se eligen 3.
+
+---
+
+**(a) Total de selecciones posibles:**
+
+$$
+\binom{32}{3} = \frac{32 \times 31 \times 30}{3 \times 2 \times 1} = \boldsymbol{4960}
+$$
+
+---
+
+**(b) Selecciones sin ninguna impresora defectuosa:**
+Elegimos las 3 de las 27 que funcionan:
+
+$$
+\binom{27}{3} = \frac{27 \times 26 \times 25}{3 \times 2 \times 1} = \boldsymbol{2925}
+$$
+
+---
+
+**Respuestas:**
+- (a) **4960**
+- (b) **2925**
+-
+
+### Problema 29
+
+**Análisis:**
+- Hay **4 reyes** en la baraja → elegimos 3: $\binom{4}{3} = 4$
+- Hay **4 reinas** en la baraja → elegimos 2: $\binom{4}{2} = 6$
+
+$$
+4 \times 6 = \boldsymbol{24}
+$$
+
+**Respuesta:**
+$$
+24
+$$
+
+### Problema 30
+
+**Análisis:**
+El orden de los ingredientes no importa → combinación:
+
+$$
+\binom{16}{2} = \frac{16 \times 15}{2 \times 1} = 120
+$$
+
+**Respuesta:**
+$$
+120
+$$
+
+### Problema 31
+
+**Análisis preliminar:** Un conjunto con 3 elementos tiene $2^3 = 8$ subconjuntos distintos.
+
+---
+
+**(a) Principio del palomar — al menos 3 idénticos:**
+En el peor caso, cada uno de los 8 subconjuntos aparece 2 veces. Con un subconjunto más, obligatoriamente uno aparecerá 3 veces:
+
+$$
+8 \times 2 + 1 = \boldsymbol{17}
+$$
+
+---
+
+**(b) 33 subconjuntos en total:**
+Dividimos 33 entre los 8 tipos distintos:
+
+$$
+33 \div 8 = 4 \text{ con residuo } 1
+$$
+
+Por lo tanto, al menos uno aparece $4 + 1 = \boldsymbol{5}$ veces.
+
+---
+
+**Respuestas:**
+- (a) **17**
+- (b) **5**
+-
+
+### Problema 32
+
+---
+
+**(a) Meses del año — 75 personas:**
+
+$$
+75 \div 12 = 6 \text{ con residuo } 3
+$$
+
+$$
+\lceil 75/12 \rceil = 6 + 1 = \boldsymbol{7}
+$$
+
+---
+
+**(b) Días del año (sin 29 feb) — garantizar al menos 7 el mismo día:**
+Hay **365 días** distintos. En el peor caso, cada día tiene 6 personas:
+
+$$
+365 \times 6 + 1 = 2190 + 1 = \boldsymbol{2191}
+$$
+
+---
+
+**Respuestas:**
+- (a) **7**
+- (b) **2191**
+-
+
+### Problema 33
+
+**Datos:** 9 rojas, 9 azules
+
+---
+
+**(a) Al menos 3 azules — peor caso:**
+Primero saca todas las rojas, luego 3 azules:
+
+$$
+9 + 3 = \boldsymbol{12}
+$$
+
+---
+
+**(b) Al menos 3 del mismo color — principio del palomar:**
+Peor caso: 2 de cada color. Con una más se cumple:
+
+$$
+2 + 2 + 1 = \boldsymbol{5}
+$$
+
+---
+
+**Respuestas:**
+- (a) **12**
+- (b) **5**
+-
+
+### Problema 34
+
+**Fórmula:**
+$$
+|A \cup B| = |A| + |B| - |A \cap B|
+$$
+
+**Sustituimos:**
+$$
+30 + 20 - 6 = \boldsymbol{44}
+$$
+
+**Respuesta:**
+$$
+44
+$$
+
+### Problema 35
+
+**Fórmula de inclusión-exclusión para 3 conjuntos:**
+$$
+|A \cup B \cup C| = |A| + |B| + |C| - |A \cap B| - |A \cap C| - |B \cap C| + |A \cap B \cap C|
+$$
+
+**Sustituimos los valores:**
+$$
+100 + 200 + 300 - 10 - 15 - 20 + 5
+$$
+$$
+= 600 - 45 + 5 = \boldsymbol{560}
+$$
+
+**Respuesta:**
+$$
+560
+$$
+
+### Problema 36
+
+**Fórmula de inclusión-exclusión:**
+$$
+|A \cup B \cup C| = |A|+|B|+|C|-|A\cap B|-|A\cap C|-|B\cap C|+|A\cap B\cap C|
+$$
+
+**Sustituimos y despejamos $x$ = personas que gustan de los tres tipos:**
+$$
+330 = 120 + 210 + 220 - 60 - 75 - 100 + x
+$$
+$$
+330 = 550 - 235 + x
+$$
+$$
+330 = 315 + x
+$$
+$$
+x = 330 - 315 = \boldsymbol{15}
+$$
+
+**Respuesta:**
+$$
+15
+$$
+
+### Problema 37
+
+**Fórmula de inclusión-exclusión para 4 conjuntos:**
+
+$$
+\begin{aligned}
+|A_1 \cup A_2 \cup A_3 \cup A_4|
+&= \sum|A_i| - \sum|A_i \cap A_j| + \sum|A_i \cap A_j \cap A_k| - |A_1 \cap A_2 \cap A_3 \cap A_4|
+\end{aligned}
+$$
+
+**Datos:**
+- Cada conjunto: $95$ → $\sum|A_i| = 4 \times 95 = 380$
+- Cada par comparte: $54$ → hay $\binom{4}{2}=6$ pares → $6 \times 54 = 324$
+- Cada terna comparte: $21$ → hay $\binom{4}{3}=4$ ternas → $4 \times 21 = 84$
+- Los cuatro conjuntos comparten: $6$
+
+**Sustituimos:**
+$$
+380 - 324 + 84 - 6 = \boldsymbol{134}
+$$
+
+**Respuesta:**
+$$
+134
+$$
+
+### Problema 38
+
+**Datos:**
+- Total de líneas: 15
+- Verbo: $|V| = 11$
+- Adjetivo: $|A| = 10$
+- Ambos: $|V \cap A| = 6$
+
+---
+
+**(a) Verbo pero sin adjetivo:**
+$$
+|V| - |V \cap A| = 11 - 6 = \boldsymbol{5}
+$$
+
+**(b) Adjetivo pero sin verbo:**
+$$
+|A| - |V \cap A| = 10 - 6 = \boldsymbol{4}
+$$
+
+**(c) Ni adjetivo ni verbo:**
+Primero calculamos líneas con al menos uno:
+$$
+|V \cup A| = 11 + 10 - 6 = 15
+$$
+Líneas sin ninguno:
+$$
+15 - 15 = \boldsymbol{0}
+$$
+
+---
+
+**Respuestas:**
+- Verbo, sin adjetivo: **5**
+- Adjetivo, sin verbo: **4**
+- Ninguno: **0**
+-
+###Problema 39
+
+## Análisis
+Datos del diagrama de Venn con tres conjuntos A, B y C:
+
+- Solo A: 15
+- Solo B: 10
+- Solo C: 9
+- A ∩ C solamente: 13
+- A ∩ B solamente: 14
+- B ∩ C solamente: 18
+- A ∩ B ∩ C: 17
+- Fuera de todos los conjuntos: 9
+
+### Conjunto A
+$$
+15 + 13 + 14 + 17 = 59
+$$
+
+### Conjunto B
+$$
+10 + 14 + 17 + 18 = 59
+$$
+
+### Conjunto C
+$$
+9 + 13 + 17 + 18 = 57
+$$
+
+### Universo U
+$$
+15 + 10 + 9 + 13 + 14 + 18 + 17 + 9 = 105
+$$
+
+### $\overline{C} \cup A \cup B$
+Todo excepto lo que está solo en C:
+$$
+105 - 9 = 96
+$$
+
+### $A \cap B \cap \overline{C}$
+Solo la región donde se cruzan A y B pero no C:
+$$
+14
+$$
+
+## Respuesta
+$$
+A = 59
+$$
+$$
+B = 59
+$$
+$$
+C = 57
+$$
+$$
+U = 105
+$$
+$$
+\overline{C} \cup A \cup B = 96
+$$
+$$
+A \cap B \cap \overline{C} = 14
+$$
+
+###Problema 40
+
+## Análisis
+Tenemos 310 estudiantes de Cálculo, 219 de Matemáticas Discretas, y 139 que cursaron ambas materias. Usamos la fórmula de la unión de dos conjuntos:
+
+$$
+|C \cup D| = |C| + |D| - |C \cap D|
+$$
+
+$$
+|C \cup D| = 310 + 219 - 139 = 390
+$$
+
+## Respuesta
+$$
+390
+$$
+
+###Problema 41
+
+## Análisis
+Tenemos 218 con bicicleta, 80 con auto, y 20 con ambos. Usamos la fórmula de la unión:
+
+$$
+|A \cup B| = |A| + |B| - |A \cap B|
+$$
+
+$$
+|A \cup B| = 218 + 80 - 20 = 278
+$$
+
+## Respuesta
+$$
+278
+$$
+
+###Problema 42
+
+## Análisis
+Tenemos 177 con iPhone, 93 con iPad, y 18 con ambos:
+
+$$
+|A \cup B| = 177 + 93 - 18 = 252
+$$
+
+## Respuesta
+$$
+252
+$$
+
+###Problema 43
+
+## Análisis
+Total de biólogos: 1186. Estudian insulina: 283, guerra biológica: 65, ambos: 17. Primero calculamos la unión:
+
+$$
+|A \cup B| = 283 + 65 - 17 = 331
+$$
+
+Restamos del total para obtener los que no estudian ninguno:
+
+$$
+1186 - 331 = 855
+$$
+
+## Respuesta
+$$
+855
+$$
+
+###Problema 44
+
+## Análisis
+Total estudiantes: 583. Matemáticas: 45, Filosofía: 19, ambos: 6.
+
+### Ni uno ni el otro
+$$
+|M \cup F| = 45 + 19 - 6 = 58
+$$
+
+$$
+583 - 58 = 525
+$$
+
+### Solo Matemáticas
+$$
+45 - 6 = 39
+$$
+
+## Respuesta
+$$
+525
+$$
+$$
+39
+$$
+
+###Problema 45
+
+## Análisis
+DS: 114, Wii: 217, ambos: 16. Calculamos "o pero no ambos":
+
+$$
+(114 - 16) + (217 - 16) = 98 + 201 = 299
+$$
+
+## Respuesta
+$$
+299
+$$
+
+###Problema 46
+
+## Análisis
+Total empleados: 1000. Rock: 259, Pop: 339, Jazz: 135. Pop ∩ Rock: 142, Jazz ∩ Rock: 37, Pop ∩ Jazz: 40, todos tres: 10.
+
+### Al menos un género
+$$
+259 + 339 + 135 - 142 - 37 - 40 + 10 = 524
+$$
+
+### No les gusta ninguno
+$$
+1000 - 524 = 476
+$$
+
+### Les gusta Pop pero no Jazz
+$$
+339 - 40 = 299
+$$
+
+## Respuesta
+$$
+476
+$$
+$$
+299
+$$
+
+###Problema 47
+
+## Análisis
+Total inversores: 1000. Correo: 604, Electrónico: 456, Ambos: 315.
+
+### No reciben boletín
+$$
+604 + 456 - 315 = 745
+$$
+
+$$
+1000 - 745 = 255
+$$
+
+### Solo versión electrónica
+$$
+456 - 315 = 141
+$$
+
+## Respuesta
+$$
+255
+$$
+$$
+141
+$$
+
+###Problema 48
+
+## Análisis
+Conjunto: \{10, 11, 12, 13\} → 4 elementos.
+
+### (i) Inyectiva y φ(10) = 11
+Quedan 3 elementos por permutar:
+
+$$
+3! = 3 \times 2 \times 1 = 6
+$$
+
+### (ii) Inyectiva y φ(10) ≠ 11
+Total permutaciones menos el caso anterior:
+
+$$
+4! - 6 = 24 - 6 = 18
+$$
+
+## Respuesta
+$$
+6
+$$
+$$
+18
+$$
+
+###Problema 49
+
+## Análisis
+Estructura: 3 letras + 4 dígitos + 3 letras = 6 letras y 4 dígitos.
+
+### Con repetición
+$$
+26^6 \times 10^4 = 308915776 \times 10000 = 3089157760000
+$$
+
+### Sin repetición
+$$
+(26 \times 25 \times 24) \times (10 \times 9 \times 8 \times 7) \times (23 \times 22 \times 21) = 834995731200
+$$
+
+### Sin repetición, 2ª letra = 'U' y 1er dígito = '8'
+$$
+(25 \times 1 \times 24) \times (1 \times 9 \times 8 \times 7) \times (22 \times 21 \times 20) = 2796441600
+$$
+
+### Probabilidad
+$$
+\frac{1}{3089157760000}
+$$
+
+## Respuesta
+$$
+3089157760000
+$$
+$$
+834995731200
+$$
+$$
+2796441600
+$$
+$$
+\frac{1}{3089157760000}
+$$
+
+###Problema 50
+
+## Análisis
+4 bases: A, C, T, G. Secuencia de longitud 24.
+
+### (a) Secuencias posibles
+$$
+4^{24} = 281474976710656
+$$
+
+### (b) Mutaciones de una letra
+24 posiciones × 3 opciones distintas:
+
+$$
+24 \times 3 = 72
+$$
+
+### (c) Mutaciones de dos letras
+Elegimos 2 posiciones y cada una tiene 3 opciones:
+
+$$
+\binom{24}{2} \times 3^2 = 276 \times 9 = 2484
+$$
+
+## Respuesta
+$$
+281474976710656
+$$
+$$
+72
+$$
+$$
+2484
+$$
